@@ -1,0 +1,26 @@
+{
+  "authority": "catalog_only_no_execution_grant",
+  "entries": [
+    {
+      "content_sha256": "sha256:907975955ac874588a555a5d5cfca909948711329ab3d96c0b92f98e37aa4187",
+      "effects": [
+        "write"
+      ],
+      "id": "capability/command/call",
+      "name": "capability/command/call",
+      "source_id": "CONNECTOR_CONTRACTS",
+      "source_kind": "connector",
+      "source_path": "urirun_connector_urivision_runtime/contracts.json",
+      "uri": "connector://capability/command/call"
+    }
+  ],
+  "entry_count": 1,
+  "generated_by": "wellmanifest-registry/0.1.0",
+  "grants_execution_authority": false,
+  "projection_id": "CONNECTOR_CONTRACTS_V1",
+  "schema": "wellmanifest.registry/projection/v1",
+  "source_dsl": "urirun_connector_urivision_runtime/connector.registry.policy",
+  "spec_sha256": "sha256:c68138045c4edb5c8e298c5dda07795751bd734edee8827377c9856b7839f86d",
+  "target_schema": "wellmanifest.registry/connectors/v1",
+  "ttl": null
+}
